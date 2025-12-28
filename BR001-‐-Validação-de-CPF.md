@@ -1,5 +1,3 @@
-# BR001 - Validação de CPF
-
 ## 📋 Contexto
 Esta regra garante que apenas CPFs válidos sejam cadastrados no sistema...
 
